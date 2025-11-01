@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 class="title">Guess the number between 0 to 100</h2>
+    <form>
+        <input class="guess-input" type="number" placeholder="Enter a number" max="100" min="0" required>
+        <div class="btns">
+            <button type="submit" class="submit-btn">Submit</button>
+            <button type="button" class="start-game-btn" disabled>Start Game</button>
+        </div>
+    </form>
+    <p class="result"></p>
+    <p class="all-guesses"></p>
+    
+    <script src="script.js"></script>
+</body>
+</html>
